@@ -1,0 +1,14 @@
+# Office temp lock files
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node / build
+node_modules/
+*.log
+
+# Scratch
+outputs/
+*.tmp
